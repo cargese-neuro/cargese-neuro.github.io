@@ -81,7 +81,7 @@ URLS = {
     "Ulises Pereira": "https://ulisespereira.github.io/",
     "Srdjan Ostojic": "https://lnc2.dec.ens.fr/fr/teams/network-dynamics-and-computations",
     "Aleksandra Walczak": "https://sites.google.com/view/statbiophysens",
-    "Tatiana Engel": "https://www.engellab.org/",
+    "Tatiana Engel": "https://collaborate.princeton.edu/en/persons/tatiana-engel/",
     "Jonathan Pillow": "https://collaborate.princeton.edu/en/persons/jonathan-william-pillow/",
     "Claudia Clopath": "https://www.imperial.ac.uk/people/c.clopath",
     "Rémi Monasson": "https://www.phys.ens.psl.eu/~monasson/",
